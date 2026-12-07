@@ -3,7 +3,7 @@
 A responsive web app to track daily expenses, view category-wise spending in a chart, and filter by category and month.
 
 ## 🔗 Live Demo
-https://github.com/Jignesh-31982/expense-tracker
+https://jignesh-31982.github.io/expense-tracker/
 
 ## ✨ Features
 - Add, edit, and delete expenses
