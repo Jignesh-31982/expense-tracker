@@ -1,0 +1,155 @@
+/* ---------- Basic reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header p {
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
+/* ---------- Main layout ---------- */
+.container {
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+/* ---------- White boxes (cards) ---------- */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* ---------- Form ---------- */
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* ---------- Total ---------- */
+.total-card {
+  text-align: center;
+}
+
+#total {
+  font-size: 36px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+/* ---------- Expense list ---------- */
+ul {
+  list-style: none;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-item small {
+  display: block;
+  color: #888;
+  margin-top: 3px;
+}
+
+.amount {
+  font-weight: bold;
+  color: #e11d48;
+}
+
+/* ---------- Edit button ---------- */
+.edit-btn {
+  background: #0ea5e9;
+  padding: 4px 9px;
+  font-size: 13px;
+  margin-left: 10px;
+}
+
+.edit-btn:hover {
+  background: #0284c7;
+}
+
+/* ---------- Delete button ---------- */
+.delete-btn {
+  background: #e11d48;
+  padding: 4px 9px;
+  font-size: 13px;
+  margin-left: 10px;
+}
+
+.delete-btn:hover {
+  background: #be123c;
+}
+
+/* ---------- Chart ---------- */
+.chart-box {
+  max-width: 320px;
+  margin: 0 auto 15px;
+}
+
+/* ---------- Filters ---------- */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.filters select, .filters input {
+  flex: 1;
+  min-width: 140px;
+}
+
+.filters button {
+  padding: 10px 16px;
+}
